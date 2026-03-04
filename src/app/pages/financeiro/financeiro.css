@@ -1,0 +1,95 @@
+.page {
+  background: radial-gradient(circle at top right, #1a1a1a, #080808);
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+/* Cards com Glassmorphism */
+.card-fiel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.card-fiel:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.value {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin: 10px 0;
+}
+
+.label {
+  color: #888;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Tabela Moderna */
+.table-container {
+  background: #111;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #222;
+}
+
+.table-dark { --bs-table-bg: transparent; }
+
+.table thead th {
+  color: #555;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid #222;
+}
+
+.table tbody td {
+  padding: 1.2rem 1rem;
+  border-bottom: 1px solid #1a1a1a;
+  font-size: 0.9rem;
+}
+
+/* Badges de Status Personalizadas */
+.status-pill {
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid currentColor;
+}
+
+/* Seletores de Período */
+.periodo-badge {
+  background: #1a1a1a;
+  padding: 8px 16px;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+.select-clean, .input-clean {
+  background: transparent;
+  color: white;
+  border: none;
+  outline: none;
+  font-weight: 600;
+}
+
+.btn-back {
+  background: transparent;
+  border: none;
+  color: #666;
+  font-size: 0.8rem;
+  transition: color 0.2s;
+}
+
+.btn-back:hover { color: #fff; }
